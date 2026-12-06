@@ -1,10 +1,41 @@
 {
 	"2.11": {
-		"November 20 2026": {
+		"December 1 2026": {
 			"Change": [
-				"Umbral Cloak AP increased from 10% to 15%."
+				"Self Heal temporary injury reduction increased from 60% to 70%.", 
+				"There is now a 5 second cooldown between sending LOOC messages."
 			], 
 			"Fix": [
+				"Scald now applies its DoT when dealing INK or SIRENIAN damage."
+			]
+		}, 
+		"November 26 2026": {
+			"Fix": [
+				"Expired resource nodes no longer require influence to collect their resources.", 
+				"Fixed issue where casting a spell the moment it comes off cooldown would cause the cooldown overlay to not show.", 
+				"Fixed Zealous Guard's sprites being incorrectly offset in certain cases.", 
+				"Fixed Flashbeam occasionally casting twice.", 
+				"Fixed some issues relating to dropping mount items while in-use."
+			]
+		}, 
+		"November 23 2026": {
+			"Addition": [
+				"\"Location\" on restraint collar remotes will now show when the collared player was last online, if they were offline at the time of use. This does not work retroactively."
+			], 
+			"Change": [
+				"Umbral Cloak AP increased from 10% to 15%.", 
+				"Books of Shadows now only shows its signatures to the book's owner.", 
+				"Hog Hunting gold reward 300 -> 350.", 
+				"Angered Arachator gold reward 1000 -> 1200.", 
+				"Grumble in the Grotto gold reward 500 -> 550.", 
+				"Apex Predator gold reward 500 -> 550.", 
+				"Chuggums gold reward 400 -> 550.", 
+				"Beast Hunter gold reward 900 -> 1000.", 
+				"Nerve Skitter now gives 25% lifesteal instead of 25% DR.", 
+				"You can now gain influence outside of your settlement, as long as you are not located in another settlement."
+			], 
+			"Fix": [
+				"Fixed Breezestep spellgem not working as intended.", 
 				"Umbral Cloak now has a cooldown for click TP."
 			]
 		}, 
