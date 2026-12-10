@@ -1,12 +1,21 @@
 {
 	"2.11": {
-		"December 1 2026": {
+		"December 7 2026": {
+			"Addition": [
+				"Added a 'Reset Listed Name' button to the guild UI's 'options' menu, which resets your name in the guild's player list to your current one."
+			], 
 			"Change": [
 				"Self Heal temporary injury reduction increased from 60% to 70%.", 
-				"There is now a 5 second cooldown between sending LOOC messages."
+				"There is now a 5 second cooldown between sending LOOC messages.", 
+				"Patreon stars no longer show next to disguised players' names in /who.", 
+				"Players now must have their current name be the same as the one they signed up to a guild with to show as online in that guild's player list.", 
+				"Removed the 'heal DR' modifier on stances.", 
+				"Mimics and Inkborne now gain shapeshift instead of the broken True Mimic/Inkborne spell."
 			], 
 			"Fix": [
-				"Scald now applies its DoT when dealing INK or SIRENIAN damage."
+				"Fixed numerous issues with Revert Mimic.", 
+				"Scald now applies its DoT when dealing INK or SIRENIAN damage.", 
+				"75% rebirth tokens now function as intended when rebirthing into a fairy."
 			]
 		}, 
 		"November 26 2026": {
