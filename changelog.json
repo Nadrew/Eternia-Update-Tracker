@@ -1,5 +1,34 @@
 {
 	"2.11": {
+		"December 15 2026": {
+			"Fix": [
+				"Fixed /countdown being stopped by LOOC slowmode."
+			]
+		}, 
+		"December 14 2026": {
+			"Addition": [
+				"Players with Faeorum Arcana can now Call Forth a \"Fairy Companion.\""
+			], 
+			"Change": [
+				"Heavily improved and fixed True Mimicry/Inkborne spell. Mimics and Inkborne will now gain their respective spell instead of shapeshift once more."
+			], 
+			"Change - Map": [
+				"Moved Caves Dungeon into the quarry at the center of the map. (669, 645, take a right)", 
+				"Moved Ice Dungeon to the ruined port in the northeast corner of the map. (829, 952)", 
+				"Tweaked Ice Dungeon interior a bit to reflect its new location.", 
+				"Added a small replacement interior for the structure that was formerly home of Ice Dungeon.", 
+				"Returned the slab, allowing the curse to subside and remaining excess of sand in the caves to clear."
+			], 
+			"Fix": [
+				"Fixed an issue where AP and DR weren't applying as intended to spell damage.", 
+				"Scald DoT now triggers Ocean's Fury's lifesteal.", 
+				"Scald DoT is now triggered by Deadline."
+			], 
+			"Fix - Map": [
+				"Fixed the bottom segments of all the crystal cave walls having no floor beneath them.", 
+				"Fixed a fairy house. You know who you are."
+			]
+		}, 
 		"December 7 2026": {
 			"Addition": [
 				"Added a 'Reset Listed Name' button to the guild UI's 'options' menu, which resets your name in the guild's player list to your current one."
@@ -10,12 +39,15 @@
 				"Patreon stars no longer show next to disguised players' names in /who.", 
 				"Players now must have their current name be the same as the one they signed up to a guild with to show as online in that guild's player list.", 
 				"Removed the 'heal DR' modifier on stances.", 
-				"Mimics and Inkborne now gain shapeshift instead of the broken True Mimic/Inkborne spell."
+				"Mimics and Inkborne now gain shapeshift instead of the broken True Mimic/Inkborne spell.", 
+				"Being Sanctified now prompts the player before application.", 
+				"Improves the number selection on Wild Card."
 			], 
 			"Fix": [
 				"Fixed numerous issues with Revert Mimic.", 
 				"Scald now applies its DoT when dealing INK or SIRENIAN damage.", 
-				"75% rebirth tokens now function as intended when rebirthing into a fairy."
+				"75% rebirth tokens now function as intended when rebirthing into a fairy.", 
+				"Fixed Acupuncture outing the disguise of the applying medic."
 			]
 		}, 
 		"November 26 2026": {
