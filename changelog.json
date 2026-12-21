@@ -1,8 +1,18 @@
 {
 	"2.11": {
-		"December 15 2026": {
+		"December 19 2026": {
+			"Addition": [
+				"Added /block [name], which blocks PMs from a given character name. Review blocked names with /blocked."
+			], 
+			"Change": [
+				"Documented the /ignore [ckey] command, which blocks global OOC from a given ckey. Review blocked ckeys with /ignored."
+			], 
+			"Removal": [
+				"Removed the 5 second cooldown between sending LOOC messages."
+			], 
 			"Fix": [
-				"Fixed /countdown being stopped by LOOC slowmode."
+				"Fixed True Mimicry/Inkborne not fully retaining a mimic'ed disguise across rejoins.", 
+				"Contagion can now be removed with a spellslip potion."
 			]
 		}, 
 		"December 14 2026": {
